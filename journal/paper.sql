@@ -1250,6 +1250,16 @@ INSERT INTO "allocation" VALUES('2026-12-05T03:01:49.318002+00:00','trend_breako
 INSERT INTO "allocation" VALUES('2026-12-05T03:01:49.319225+00:00','daily_trend+macro',0.0,0.446,12.5,1.1,'shadow',125);
 INSERT INTO "allocation" VALUES('2026-12-05T03:01:49.320494+00:00','trend_pullback',0.0,-0.08,149.1,-0.71,'shadow',125);
 INSERT INTO "allocation" VALUES('2026-12-05T03:01:49.321692+00:00','zone_v18',0.0,2.994,2.0,1335.24,'flag_promote',125);
+INSERT INTO "allocation" VALUES('2026-12-06T07:14:29.192485+00:00','daily_trend',1.0,0.324,11.0,0.73,'active',126);
+INSERT INTO "allocation" VALUES('2026-12-06T07:14:29.194387+00:00','daily_trend_long',0.0,0.951,14.2,1.8,'shadow',126);
+INSERT INTO "allocation" VALUES('2026-12-06T07:14:29.195998+00:00','london_breakout',0.0,0.087,120.9,1.19,'shadow',126);
+INSERT INTO "allocation" VALUES('2026-12-06T07:14:29.197633+00:00','trend_breakout',0.0,0.264,154.3,1.65,'shadow',126);
+INSERT INTO "allocation" VALUES('2026-12-06T07:14:29.199051+00:00','mean_reversion',0.0,0.328,14.2,0.75,'shadow',126);
+INSERT INTO "allocation" VALUES('2026-12-06T07:14:29.200470+00:00','london_breakout+macro',0.0,0.152,88.9,1.81,'shadow',126);
+INSERT INTO "allocation" VALUES('2026-12-06T07:14:29.201951+00:00','trend_breakout+macro',0.0,0.279,124.2,1.52,'shadow',126);
+INSERT INTO "allocation" VALUES('2026-12-06T07:14:29.203284+00:00','daily_trend+macro',0.0,0.446,12.5,1.1,'shadow',126);
+INSERT INTO "allocation" VALUES('2026-12-06T07:14:29.204689+00:00','trend_pullback',0.0,-0.08,149.1,-0.71,'shadow',126);
+INSERT INTO "allocation" VALUES('2026-12-06T07:14:29.206007+00:00','zone_v18',0.0,2.994,2.0,1335.24,'flag_promote',126);
 CREATE TABLE discrepancies (ts TEXT, route TEXT, entry_time TEXT, field TEXT, frozen REAL, replay REAL);
 CREATE TABLE equity (ts TEXT PRIMARY KEY, equity REAL, open_pnl REAL, closed_pnl REAL, run_id INTEGER);
 INSERT INTO "equity" VALUES('2026-10-29 19:45:00+00:00',10000.0,0.0,0.0,1);
@@ -1351,7 +1361,7 @@ INSERT INTO "equity" VALUES('2026-12-03 20:45:00+00:00',9963.4680729262454,0.0,-
 INSERT INTO "equity" VALUES('2026-12-04 06:30:00+00:00',9963.4680729262454,0.0,-36.531927073755334,121);
 INSERT INTO "equity" VALUES('2026-12-04 10:30:00+00:00',9963.4680729262454,0.0,-36.531927073755334,122);
 INSERT INTO "equity" VALUES('2026-12-04 15:30:00+00:00',9963.4680729262454,0.0,-36.531927073755334,123);
-INSERT INTO "equity" VALUES('2026-12-04 21:45:00+00:00',9963.4680729262454,0.0,-36.531927073755334,125);
+INSERT INTO "equity" VALUES('2026-12-04 21:45:00+00:00',9963.4680729262454,0.0,-36.531927073755334,126);
 CREATE TABLE notes (ts TEXT, author TEXT, route TEXT, text TEXT, tags TEXT);
 CREATE TABLE runs (
   run_id INTEGER PRIMARY KEY AUTOINCREMENT, ts TEXT, last_bar TEXT, n_bars INTEGER,
@@ -1481,6 +1491,7 @@ INSERT INTO "runs" VALUES(122,'2026-12-04T10:48:01.746219+00:00','2026-12-04 10:
 INSERT INTO "runs" VALUES(123,'2026-12-04T15:49:46.629262+00:00','2026-12-04 15:30:00+00:00',69325,'twelvedata_spot (+20 bars)',0.0,'spot=3734.69 last_bar_close=3730.28','github-actions');
 INSERT INTO "runs" VALUES(124,'2026-12-04T23:08:02.355182+00:00','2026-12-04 21:45:00+00:00',69350,'twelvedata_spot (+25 bars)',0.0,'spot=3790.46 last_bar_close=3792.39','github-actions');
 INSERT INTO "runs" VALUES(125,'2026-12-05T03:01:48.640212+00:00','2026-12-04 21:45:00+00:00',69350,'twelvedata_spot (+0 bars)',0.0,'spot=3790.46 last_bar_close=3792.39','daily-report');
+INSERT INTO "runs" VALUES(126,'2026-12-06T07:14:28.448689+00:00','2026-12-04 21:45:00+00:00',69350,'twelvedata_spot (+0 bars)',0.0,'spot=3790.45 last_bar_close=3792.39','github-actions');
 CREATE TABLE signals (
   route TEXT, bar_time TEXT, side INTEGER, close REAL, sl_dist REAL, tp_dist REAL, run_id INTEGER,
   PRIMARY KEY (route, bar_time));
@@ -1646,5 +1657,5 @@ INSERT INTO "trades" VALUES('london_breakout','2026-12-04 08:00:00+00:00','2026-
 INSERT INTO "trades" VALUES('london_breakout+macro','2026-12-04 08:00:00+00:00','2026-12-04 13:00:00+00:00',-1,3632.6609999999996,3696.2033846967106,3696.0033846967108,3521.9109999999996,13.0,-50.639193030450457,-1.0042625487071974,'stop',5,'closed',0.0,'{"close": 3632.197, "atr": 21.11413, "adx": 30.37696, "rsi": 31.43267, "vol_ratio": 1.05203, "ema50": 3683.8802, "ema200": 3663.51605, "DFII10": 2.88, "ry_chg20": 0.1, "dxy_chg20": 0.01759, "vix_z": 0.25708, "hour": 7.0, "spread_model": 0.25}',122,123);
 INSERT INTO "trades" VALUES('trend_breakout','2026-12-04 17:00:00+00:00',NULL,1,3766.585,3792.389,3716.7454473889375,NULL,13.0,26.829859992749523,0.51633689814238071,'',4,'open',0.0,'{"close": 3766.229, "atr": 24.91978, "adx": 28.66675, "rsi": 67.6631, "vol_ratio": 1.21, "ema50": 3685.62893, "ema200": 3665.47435, "DFII10": 2.88, "ry_chg20": 0.1, "dxy_chg20": 0.01759, "vix_z": 0.25708, "hour": 16.0, "spread_model": 0.35}',124,NULL);
 DELETE FROM "sqlite_sequence";
-INSERT INTO "sqlite_sequence" VALUES('runs',125);
+INSERT INTO "sqlite_sequence" VALUES('runs',126);
 COMMIT;
