@@ -1,6 +1,6 @@
 # Paper trading report
 
-Last run: 2026-12-07T21:43:14.323773+00:00 | last bar 2026-12-07 21:15:00+00:00 | basis 0.00 spot=3778.86 last_bar_close=3778.61
+Last run: 2026-12-08T07:16:19.079094+00:00 | last bar 2026-12-08 07:00:00+00:00 | basis 0.00 spot=3785.58 last_bar_close=3787.22
 Equity: 9,963.47 (closed -36.53, open +0.00)
 
 ## Route status (backtest + paper, recency-weighted)
@@ -31,6 +31,6 @@ True      daily_trend                 2     0.500 -0.365   -0.729  -36.532
                route  portfolio                entry_time  side    entry          sl  tp        pnl
 trend_breakout+macro      False 2026-10-30 04:00:00+00:00    -1 3992.903 4022.321288 NaN 199.408273
    daily_trend+macro      False 2026-10-30 20:00:00+00:00    -1 3882.699 4043.289012 NaN   2.217137
-      trend_breakout      False 2026-12-04 17:00:00+00:00     1 3766.585 3716.745447 NaN  13.915680
+      trend_breakout      False 2026-12-04 17:00:00+00:00     1 3766.585 3716.745447 NaN  17.861269
 
 Total closed trades: 34. Judge routes after 100+ trades, not after a month.
