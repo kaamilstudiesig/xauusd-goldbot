@@ -1,6 +1,6 @@
 # Paper trading report
 
-Last run: 2026-12-15T16:40:53.444026+00:00 | last bar 2026-12-15 16:15:00+00:00 | basis 0.00 spot=3695.49 last_bar_close=3700.57
+Last run: 2026-12-16T07:58:04.144078+00:00 | last bar 2026-12-16 07:30:00+00:00 | basis 0.00 spot=3677.55 last_bar_close=3681.19
 Equity: 9,963.47 (closed -36.53, open +0.00)
 
 ## Route status (backtest + paper, recency-weighted)
